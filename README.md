@@ -48,8 +48,9 @@ flutter pub get
 
 ### 4. Configure Environment Variables
 
-1. Open the `.env` file in the root directory
-2. Replace `your_gemini_api_key_here` with your actual API key:
+1. Create a `.env` file in the root directory of the project
+2. Open the `.env` file
+3. Replace `your_gemini_api_key_here` with your actual API key:
 
 ```env
 GEMINI_API_KEY=your_actual_api_key_here
